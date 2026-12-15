@@ -10,6 +10,7 @@ test.beforeEach(async ({ page }) => {
     await page.getByTestId('login-email').fill(process.env.LOGIN_EMAIL!);
     await page.getByTestId('login-password').fill(process.env.LOGIN_PASSWORD!);
     await page.getByTestId('login-submit').click();
+    await expect(page.getByTestId('login-submit')).toBeHidden(); 
     await page.getByTestId('account-menu-trigger').click();
 });
 
