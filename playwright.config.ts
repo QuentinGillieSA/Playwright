@@ -1,6 +1,6 @@
 import { defineConfig, devices } from '@playwright/test';
 import dotenv from 'dotenv';
-import path from 'path/win32';
+import path from 'path';
 
 const environment = process.env.ENV ?? 'local';
 const envPath = path.resolve(__dirname, 'env', `env.${environment}`);

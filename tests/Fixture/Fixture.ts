@@ -1,4 +1,4 @@
-import test, { test as base } from '@playwright/test';
+import { test as base } from '@playwright/test';
 import { paymentPage } from '../POM/payment';
 import { shippingPage } from '../POM/shipping';
 import { reviewPage } from '../POM/review';
