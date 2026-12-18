@@ -3,6 +3,8 @@ import { shippingPage } from './shipping';
 import { paymentPage } from './payment';
 import { reviewPage } from './review';
 
+declare const process: { env: Record<string, string | undefined> };
+
 //login on missionplaywright.fr before each test
 test.beforeEach(async ({ page }) => {
     await page.goto('https://practice.missionplaywright.fr/exercises/checkout-form');
